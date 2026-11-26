@@ -13,8 +13,8 @@ setup(
     packages=find_packages(),
     install_requires=[
         'cryptography==40.0.2',
-        'Django~=5.1',
-        'djangorestframework~=3.15',
+        'Django==5.1.6',
+        'djangorestframework==3.15.2',
         'oauthlib==3.2.2',
         'PyJWT==2.9.0',
         'python-jose==3.3.0',

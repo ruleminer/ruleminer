@@ -17,6 +17,7 @@ setup(
         ]
     },
     install_requires=[
+        'chardet==5.2.0',
         'ecs-logging==2.2.0',
         'imbalanced-learn==0.12.3',
         'imodels==1.4.6',
@@ -31,6 +32,7 @@ setup(
         'papermill==2.6.0',
         'pydantic==2.10.6',
         'pygraphviz==1.11',
+        'pyparsing==3.2.3',
         'scikit-learn==1.5.2',
         'osqp >=0.6.3,<1.0.0',
         'scikit-survival==0.23.0',
